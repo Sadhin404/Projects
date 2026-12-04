@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Avro2Bijoy</string>
+    <string name="acc_desc">সিলেক্ট করা বাংলা (ইউনিকোড) লেখা বিজয় ANSI-তে রূপান্তর করে, floating button চাপলেই।</string>
+</resources>
