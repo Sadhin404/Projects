@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="144" viewBox="0 0 640 144" role="img" aria-label="Download APK — AQI Weather v2.3, Android 8.0+">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#29B6F6"/>
+      <stop offset="0.55" stop-color="#039BE5"/>
+      <stop offset="1" stop-color="#01579B"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="634" height="138" rx="34" fill="url(#bg)"/>
+  <rect x="3" y="3" width="634" height="138" rx="34" fill="url(#sheen)"/>
+  <rect x="3.75" y="3.75" width="632.5" height="136.5" rx="33" fill="none" stroke="#B3E5FC" stroke-opacity="0.65" stroke-width="1.5"/>
+  <!-- download arrow glyph -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M116 34 v52"/>
+    <path d="M88 62 l28 28 28 -28"/>
+    <path d="M78 108 h76"/>
+  </g>
+  <text x="186" y="76" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF" letter-spacing="0.5">Download APK</text>
+  <text x="188" y="112" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#E1F5FE">AQI Weather v2.3 · Android 8.0+</text>
+</svg>

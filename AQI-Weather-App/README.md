@@ -2,6 +2,8 @@
 
 <img src="banner.svg" alt="AQI Weather — AI Air Quality Forecast for Bangladesh" width="100%"/>
 
+<p align="center"><a href="https://github.com/Sadhin404/Projects/releases/download/aqi-weather-v2.3/AQI_Weather_v2.3.apk"><img src="button.svg" alt="Download APK" width="320"></a></p>
+
 # 🌤️ AQI Weather
 
 **AI-powered air quality forecasts and live weather for six Bangladeshi cities — wrapped in a living, animated sky and real glass UI.**
