@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive-icon background: deep-sky vertical gradient + soft top light +
+     a few faint stars. Drawn as layered shapes so aapt2 compiles it anywhere. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#0A1C3E"
+                android:centerColor="#124E7D"
+                android:endColor="#177E8C" />
+        </shape>
+    </item>
+    <!-- top light wash (the "liquid glass" ambience) -->
+    <item android:bottom="52dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#3DFFFFFF"
+                android:endColor="#00FFFFFF" />
+        </shape>
+    </item>
+    <!-- faint stars -->
+    <item android:left="22dp" android:top="17dp" android:width="2.6dp" android:height="2.6dp">
+        <shape android:shape="oval">
+            <solid android:color="#B3FFFFFF" />
+        </shape>
+    </item>
+    <item android:left="80dp" android:top="27dp" android:width="1.8dp" android:height="1.8dp">
+        <shape android:shape="oval">
+            <solid android:color="#80FFFFFF" />
+        </shape>
+    </item>
+    <item android:left="66dp" android:top="12dp" android:width="1.5dp" android:height="1.5dp">
+        <shape android:shape="oval">
+            <solid android:color="#99FFFFFF" />
+        </shape>
+    </item>
+    <item android:left="88dp" android:top="58dp" android:width="1.6dp" android:height="1.6dp">
+        <shape android:shape="oval">
+            <solid android:color="#66FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

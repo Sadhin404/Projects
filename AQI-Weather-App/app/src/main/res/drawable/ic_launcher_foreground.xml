@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive-icon foreground: a glossy LIQUID-GLASS droplet with an air swirl
+     inside and a specular highlight — minimal, premium, readable at small sizes.
+     Canvas 108x108; the mark stays inside the adaptive safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- soft ground glow under the droplet -->
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M54,84m-15,0a15,3.2 0,1 0,30 0a15,3.2 0,1 0,-30 0z" />
+
+    <!-- glass body: translucent icy fill -->
+    <path
+        android:fillColor="#B3DFF3FA"
+        android:pathData="M54,29C50,40 35,52 35,63a19,19 0,1 0,38 0C73,52 58,40 54,29z" />
+
+    <!-- inner glass depth: smaller, fainter droplet shifted up -->
+    <group
+        android:pivotX="54"
+        android:pivotY="58"
+        android:scaleX="0.78"
+        android:scaleY="0.78">
+        <path
+            android:fillColor="#4DFFFFFF"
+            android:pathData="M54,29C50,40 35,52 35,63a19,19 0,1 0,38 0C73,52 58,40 54,29z" />
+    </group>
+
+    <!-- air swirl inside the droplet -->
+    <path
+        android:strokeColor="#E6FFFFFF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M41,64a13.5,13.5 0,0 1,24 -5" />
+    <path
+        android:strokeColor="#B3FFFFFF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M45,72a10,10 0,0 0,16 1" />
+
+    <!-- specular highlight: elongated gloss, top-left of the droplet -->
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M45.5,40c-3.2,0 -5.5,3.8 -5.5,8.2s2.3,8.2 5.5,8.2 5.5,-3.8 5.5,-8.2 -2.3,-8.2 -5.5,-8.2z" />
+    <path
+        android:fillColor="#99FFFFFF"
+        android:pathData="M63,45c-1.8,0 -3.2,2 -3.2,4.4s1.4,4.4 3.2,4.4 3.2,-2 3.2,-4.4 -1.4,-4.4 -3.2,-4.4z" />
+
+    <!-- two tiny air bubbles -->
+    <path
+        android:fillColor="#B3FFFFFF"
+        android:pathData="M64,55m-1.8,0a1.8,1.8 0,1 0,3.6 0a1.8,1.8 0,1 0,-3.6 0z" />
+    <path
+        android:fillColor="#80FFFFFF"
+        android:pathData="M59,50m-1.2,0a1.2,1.2 0,1 0,2.4 0a1.2,1.2 0,1 0,-2.4 0z" />
+</vector>
