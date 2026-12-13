@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="EduPredict AI — Logic-Driven Student Performance Prediction and Academic Risk Analysis">
+  <title>EduPredict AI</title>
+  <desc>Logic-Driven Student Performance Prediction and Academic Risk Analysis System</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b24">
+        <animate attributeName="stop-color" values="#070b24;#0b1038;#070b24" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="48%" stop-color="#1e1b6e">
+        <animate attributeName="stop-color" values="#1e1b6e;#312e81;#1e1b6e" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#6d28d9">
+        <animate attributeName="stop-color" values="#6d28d9;#4f46e5;#6d28d9" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#c7d2fe"/>
+      <stop offset="75%" stop-color="#a5b4fc"/>
+      <stop offset="100%" stop-color="#e9d5ff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.4 0;0.4 0;-0.4 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="roundClip">
+      <rect x="0" y="0" width="1200" height="360" rx="28"/>
+    </clipPath>
+    <style>
+      .title { font-family: 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-size: 84px; font-weight: 800; letter-spacing: -1.5px; }
+      .subtitle { font-family: 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-size: 25px; font-weight: 500; letter-spacing: 0.2px; }
+      .pill { font-family: 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 2.2px; }
+      .chip { font-family: 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 600; }
+      .fadeUp { animation: fadeUp 1.1s ease-out both; }
+      .fadeUp2 { animation: fadeUp 1.1s ease-out 0.18s both; }
+      .fadeUp3 { animation: fadeUp 1.1s ease-out 0.36s both; }
+      .fadeUp4 { animation: fadeUp 1.1s ease-out 0.54s both; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(18px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .pulse { animation: pulse 3.2s ease-in-out infinite; transform-origin: center; }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#roundClip)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+
+    <!-- ambient grid -->
+    <g stroke="#ffffff" stroke-opacity="0.055" stroke-width="1">
+      <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200"/>
+      <path d="M120 0V360M240 0V360M360 0V360M480 0V360M600 0V360M720 0V360M840 0V360M960 0V360M1080 0V360"/>
+    </g>
+
+    <!-- floating orbs -->
+    <circle cx="105" cy="70" r="150" fill="url(#orbCyan)" filter="url(#soft)">
+      <animate attributeName="cy" values="70;105;70" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="105;140;105" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1090" cy="285" r="190" fill="url(#orbViolet)" filter="url(#soft)">
+      <animate attributeName="cy" values="285;238;285" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="1090;1045;1090" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="930" cy="55" r="120" fill="url(#orbIndigo)" filter="url(#soft)">
+      <animate attributeName="cy" values="55;92;55" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="250" cy="320" r="110" fill="url(#orbViolet)" filter="url(#soft)" opacity="0.7">
+      <animate attributeName="cy" values="320;285;320" dur="10s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- rising data particles -->
+    <g fill="#c7d2fe">
+      <circle cx="180" cy="300" r="3" opacity="0.7">
+        <animate attributeName="cy" values="300;80" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.8;0" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1015" cy="320" r="3.5" opacity="0.7">
+        <animate attributeName="cy" values="320;70" dur="8.5s" begin="-2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.85;0" dur="8.5s" begin="-2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="880" cy="310" r="2.5" opacity="0.6">
+        <animate attributeName="cy" values="310;110" dur="6.5s" begin="-4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.7;0" dur="6.5s" begin="-4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="330" cy="325" r="2.5" opacity="0.6">
+        <animate attributeName="cy" values="325;120" dur="9s" begin="-1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.7;0" dur="9s" begin="-1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="720" cy="330" r="3" opacity="0.6">
+        <animate attributeName="cy" values="330;95" dur="7.8s" begin="-5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.75;0" dur="7.8s" begin="-5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- animated trend line (right side) -->
+    <g opacity="0.9">
+      <path d="M815 262 L880 226 L935 240 L995 182 L1055 196 L1125 128" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" stroke-dasharray="420" stroke-dashoffset="420">
+        <animate attributeName="stroke-dashoffset" values="420;0;0;420" keyTimes="0;0.45;0.85;1" dur="7s" repeatCount="indefinite"/>
+      </path>
+      <g fill="#ffffff" stroke="#818cf8" stroke-width="3">
+        <circle cx="815" cy="262" r="6"><animate attributeName="r" values="5;7.5;5" dur="2.6s" repeatCount="indefinite"/></circle>
+        <circle cx="935" cy="240" r="6"><animate attributeName="r" values="5;7.5;5" dur="2.6s" begin="-0.8s" repeatCount="indefinite"/></circle>
+        <circle cx="1055" cy="196" r="6"><animate attributeName="r" values="5;7.5;5" dur="2.6s" begin="-1.6s" repeatCount="indefinite"/></circle>
+        <circle cx="1125" cy="128" r="7" fill="#c084fc" stroke="#ffffff"><animate attributeName="r" values="6;9;6" dur="2.6s" begin="-0.4s" repeatCount="indefinite"/></circle>
+      </g>
+      <!-- mini bars -->
+      <g fill="#ffffff" fill-opacity="0.16">
+        <rect x="828" y="282" width="26" height="42" rx="6">
+          <animate attributeName="height" values="42;58;42" dur="3.4s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="282;266;282" dur="3.4s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="906" y="268" width="26" height="56" rx="6">
+          <animate attributeName="height" values="56;40;56" dur="3.8s" begin="-1s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="268;284;268" dur="3.8s" begin="-1s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="984" y="248" width="26" height="76" rx="6">
+          <animate attributeName="height" values="76;92;76" dur="3.2s" begin="-2s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="248;232;248" dur="3.2s" begin="-2s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="1062" y="228" width="26" height="96" rx="6">
+          <animate attributeName="height" values="96;78;96" dur="4s" begin="-0.5s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="228;246;228" dur="4s" begin="-0.5s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+
+    <!-- glass panel behind text -->
+    <rect x="52" y="42" width="700" height="276" rx="24" fill="#ffffff" fill-opacity="0.055" stroke="#ffffff" stroke-opacity="0.14"/>
+    <rect x="52" y="42" width="700" height="276" rx="24" fill="none" stroke="url(#accent)" stroke-opacity="0.35" stroke-width="1.5"/>
+
+    <!-- top pill -->
+    <g class="fadeUp">
+      <rect x="84" y="70" width="432" height="36" rx="18" fill="#ffffff" fill-opacity="0.10" stroke="#c7d2fe" stroke-opacity="0.45"/>
+      <circle cx="108" cy="88" r="5" fill="#34d399" class="pulse"/>
+      <text x="124" y="94" class="pill" fill="#c7d2fe">LIVE &#183; RULE-BASED &#183; EXPLAINABLE</text>
+    </g>
+
+    <!-- title -->
+    <text x="82" y="182" class="title fadeUp2" fill="url(#titleGrad)">EduPredict AI</text>
+
+    <!-- animated underline -->
+    <rect x="86" y="200" width="0" height="6" rx="3" fill="url(#accent)">
+      <animate attributeName="width" values="0;330;330;0" keyTimes="0;0.22;0.88;1" dur="8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- subtitle -->
+    <text x="84" y="244" class="subtitle fadeUp3" fill="#e0e7ff">Logic-Driven Student Performance Prediction</text>
+    <text x="84" y="278" class="subtitle fadeUp3" fill="#a5b4fc">and Academic Risk Analysis System</text>
+
+    <!-- chips -->
+    <g class="fadeUp4">
+      <rect x="84" y="292" width="150" height="0" rx="0" fill="none"/>
+      <text x="84" y="306" class="chip" fill="#c7d2fe" opacity="0.92">Dashboard &#183; Risk Analysis &#183; What-If &#183; CGPA Calculator</text>
+    </g>
+
+    <!-- border sheen -->
+    <rect x="1" y="1" width="1198" height="358" rx="28" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+  </g>
+</svg>
