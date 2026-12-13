@@ -933,7 +933,7 @@ function runAction(action, el, ev){
     case 'do-login': doLogin(); break;
     case 'select-role': selectRole(arg); break;
     case 'go': ev.preventDefault(); go(arg, arg2 || undefined); break;
-    case 'logout': logout(); break;
+    case 'logout': ev.preventDefault(); logout(); break;
     case 'open-drawer': openDrawer(); break;
     case 'notif': toggleNotif(ev); break;
     case 'stu-prev': stuUI.page--; drawStudentTable(); break;
@@ -987,7 +987,12 @@ document.addEventListener('change', function(ev){
 
 /* ============================================================
    BOOT — intentionally the last code in the file. Every renderer in every
-   script block above is defined by now, so a returning user whose role is
-   still saved lands directly on a fully working dashboard.
+   script block above is defined by now. The site ALWAYS opens on the
+   landing homepage: any demo sign-in session saved by a previous visit
+   is cleared here on load, so a fresh page load / revisit never jumps
+   straight into the dashboard — the user signs in with a role from the
+   homepage each visit. All other persisted data (students, tasks,
+   planner, history, settings, theme, CGPA) is kept untouched.
    ============================================================ */
-if(state.role){ view={name:'app'}; renderApp(); } else { renderLanding(); }
+if(state.role || state.myStudentId){ state.role=null; state.myStudentId=null; save(); }
+renderLanding();

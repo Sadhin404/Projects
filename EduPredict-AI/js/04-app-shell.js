@@ -240,7 +240,7 @@ function renderApp(){
   app.innerHTML =
   '<div class="shell">'+
     '<aside class="sidebar" aria-label="Main navigation">'+
-      '<a class="logo" href="#" data-action="go" data-arg="overview" style="padding:.2rem .4rem .9rem"><span class="logo-mark">'+icon('grad',21)+'</span>EduPredict AI</a>'+
+      '<a class="logo" href="#" data-action="logout" title="Back to homepage" aria-label="EduPredict AI — back to homepage" style="padding:.2rem .4rem .9rem"><span class="logo-mark">'+icon('grad',21)+'</span>EduPredict AI</a>'+
       '<nav class="side-nav" aria-label="Sections">'+
       navHtml +
       (state.role!=='student' ? '<button class="side-link" data-action="go" data-arg="methodology">'+icon('scale',19)+' Methodology</button>' : '')+
